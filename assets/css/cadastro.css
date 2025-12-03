@@ -1,0 +1,30 @@
+:root {
+  --bs-my-gold-light: #927301e0;
+  --bs-primary-dark: #042052d7;
+}
+
+.bg-cadastro {
+  background-color: #f7d82821;
+  padding: 50px 0;
+}
+
+.form-cadastro {
+  background: #ffffff;
+  border: 4px solid #807128;
+  border-radius: 12px;
+}
+
+.form-cadastro input,
+.form-cadastro textarea {
+  border: 3px solid var(--bs-my-gold-light);
+  border-radius: 6px;
+}
+
+.titulo-cadastro {
+  border: 3px solid var(--bs-my-gold-light);
+  padding: 2px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bolder;
+  background-color: var(--bs-primary-dark);
+}

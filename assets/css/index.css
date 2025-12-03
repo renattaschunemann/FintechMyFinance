@@ -1,0 +1,98 @@
+:root {
+  --bs-my-gold-light: #927301e0;
+  --bs-primary-dark: #01399967;
+}
+
+.card-gold {
+  background-color: var(--bs-primary-dark);
+}
+
+.card-gold h5 {
+  color: var(--bs-my-gold-light);
+}
+
+.card-gold .btn {
+  display: block;
+  margin: 0 auto;
+}
+
+.card-horizontal {
+  border: 3px solid #927301;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.card-horizontal .card-body {
+  flex-grow: 1;
+}
+
+.card-horizontal .card-footer {
+  margin-top: auto;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.aside-box {
+  border: 3px solid #927301;
+  background: #fdf7df;
+}
+
+.table-ranking th {
+  background-color: #013999;
+  color: white;
+}
+
+.table-ranking td {
+  background-color: #ffffff;
+}
+
+.table-ranking td.text-warning {
+  color: #927301 !important;
+}
+
+.main-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.aside-ranking {
+  width: 260px;
+  margin-left: 0px;
+  background: #0a1a38;
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 20px;
+  height: fit-content;
+  color: white;
+  position: sticky;
+  margin-top: 100px;
+}
+
+.aside-ranking h4 {
+  color: #d4af37;
+  font-weight: bold;
+  text-align: center;
+  font-size: medium;
+}
+
+.aside-ranking table {
+  width: 100%;
+  color: white;
+  font-size: small;
+}
+
+.aside-ranking th {
+  color: #d4af37;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d4af37;
+}
+
+.aside-ranking td {
+  padding: 6px 2px;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+  text-align: center;
+}

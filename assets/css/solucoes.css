@@ -1,0 +1,27 @@
+:root {
+  --bs-my-gold-light: #927301e0;
+  --bs-primary-dark: #013999;
+}
+
+.centralizado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+.centralizado img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.centralizado h1,
+.centralizado p {
+  color: var(--bs-primary-dark);
+}
